@@ -12,6 +12,10 @@
 
 ![theme-jellybeans](img/theme-jellybeans.png)
 
+## NeoSolarized
+
+![theme-nord](img/theme-NeoSolarized.png)
+
 ## Nord
 
 ![theme-nord](img/theme-nord.png)
