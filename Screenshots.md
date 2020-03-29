@@ -1,29 +1,35 @@
 # Screenshots
 
-## Deus
+## Sample configuration
+
+### Deus
 
 ![theme-deus](img/theme-deus.png)
 
-## Gruvbox8
+### Gruvbox8
 
 ![theme-gruvbox8](img/theme-gruvbox8.png)
 
-## Jellybeans
+### Jellybeans
 
 ![theme-jellybeans](img/theme-jellybeans.png)
 
-## NeoSolarized
+### NeoSolarized
 
 ![theme-nord](img/theme-NeoSolarized.png)
 
-## Nord
+### Nord
 
 ![theme-nord](img/theme-nord.png)
 
-## Palenight
+### Palenight
 
 ![theme-palenight](img/theme-palenight.png)
 
-## Sonokai
+### Sonokai
 
 ![theme-sonokai](img/theme-sonokai.png)
+
+## Errors
+
+![error-gruvbox8](img/error-gruvbox8.png)
